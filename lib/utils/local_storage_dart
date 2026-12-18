@@ -1,0 +1,227 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+class Preferences {
+  static SharedPreferences? prefs;
+  static const String companyID = 'companyID';
+  static const String userName = 'userName';
+  static const String email = 'email';
+  static const String phone = 'phone';
+  static const String state = "state";
+  static const String district = 'district';
+  static const String hQID = "hQID";
+  static const String name = "name";
+  static const String RId = "RId";
+  static const String address = "address";
+  static const String post = "post";
+  static const String hQ = "hQ";
+  static const String designation = "designation";
+  static const String qulification = "qulification";
+  static const String dob = "dob";
+  static const String type = "type";
+  static const String doctorid = "doctorid";
+  static const String areaid = "areaid";
+  static const String isSelfee = "isSelfee";
+  static const String validatetill = "validatetill";
+  static const String CompanyLevel = "CompanyLevel";
+  static const String loginID = "loginID";
+
+
+
+
+
+     
+
+
+  
+   static Future initSharedPreference() async {
+    prefs = await SharedPreferences.getInstance();
+  }
+
+  static clearPreference() async {
+    final instance = await SharedPreferences.getInstance();
+    instance.clear();
+  }
+    static void setAreaId(String newAreaId) {
+    prefs!.setString(areaid, newAreaId);
+  }
+
+  static String? getAreaId() {
+    return prefs!.getString(areaid);
+  }
+  static void setDOB(String newDOB) {
+    prefs!.setString(dob, newDOB);
+  }
+
+  static String? getDOB() {
+    return prefs!.getString(dob);
+  }
+   static void setDoctorId(String newDoctorId) {
+    prefs!.setString(doctorid, newDoctorId);
+  }
+
+  static String? getDoctorId() {
+    return prefs!.getString(doctorid);
+  }
+  static void setType(String newType) {
+    prefs!.setString(type, newType);
+  }
+
+  static String? getType() {
+    return prefs!.getString(type);
+  }
+ static void setQualification(String newQualification) {
+    prefs!.setString(qulification, newQualification);
+  }
+
+  static String? getQualification() {
+    return prefs!.getString(qulification);
+  }
+ static void setPost(String newPost) {
+    prefs!.setString(post, newPost);
+  }
+
+  static String? getPost() {
+    return prefs!.getString(post);
+  }
+ static void setAddress(String newAddress) {
+    prefs!.setString(address, newAddress);
+  }
+
+  static String? getAddress() {
+    return prefs!.getString(address);
+  }
+
+
+ static void setDesignation(String newDesignation) {
+    prefs!.setString(designation, newDesignation);
+  }
+
+  static String? getdesignation() {
+    return prefs!.getString(designation);
+  }
+ static void setHqName(String newHq) {
+    prefs!.setString(hQ, newHq);
+  }
+
+  static String? getHqName() {
+    return prefs!.getString(hQ);
+  }
+  static void setCompanyID(String cID) {
+    prefs!.setString(companyID, cID);
+  }
+
+  static String? getCompanyID() {
+    return prefs!.getString(companyID);
+  }
+
+  static void setPhone(String phoneNew) {
+    prefs!.setString(phone, phoneNew);
+  }
+
+  static String? getPhone() {
+    return prefs!.getString(phone);
+  }
+
+  static void setState(String newState) {
+    prefs!.setString(state, newState);
+  }
+
+  static String? getState() {
+    return prefs!.getString(state);
+  }
+
+  static void setDistrict(String newDistrict) {
+    prefs!.setString(district, newDistrict);
+  }
+
+  static String? getDistrict() {
+    return prefs!.getString(district);
+  }
+
+  static void setUserName(String un) {
+    prefs!.setString(userName, un);
+  }
+
+  static String? getUserName() {
+    return prefs!.getString(userName);
+  }
+static void setHqId(String hID) {
+    prefs!.setString(hQID, hID);
+  }
+
+  static String? getHqId() {
+    return prefs!.getString(hQID);
+  }
+
+static void setName(String nm) {
+    prefs!.setString(name, nm);
+  }
+
+  static String? getName() {
+    return prefs!.getString(name);
+  }
+   static Future<void> setEmail(String emailID) async {
+    await prefs!.setString(email, emailID);
+  }
+  static String? getEmail() {
+    return prefs!.getString(email);
+  }
+ static Future<void> setRId(String rId) async {
+    await prefs!.setString(RId, rId);
+  }
+
+  static String? getRId() {
+    return prefs!.getString(RId);
+  }
+
+  static Future<void> clearRId() async {
+    await prefs!.remove(RId);
+  }
+
+
+
+   static Future<void> setSelfee(String value) async {
+      await prefs!.setString(isSelfee, value);
+    }
+
+    static String? getSelfee() {
+      return prefs!.getString(isSelfee);
+    }
+
+    //validatetill
+
+
+
+   static Future<void> setVlaidateTill(String value) async {
+      await prefs!.setString(validatetill, value);
+    }
+
+    static String? getValidateTill() {
+      return prefs!.getString(validatetill);
+    }
+
+
+
+
+   static Future<void> setCompanyLevel(String value) async {
+      await prefs!.setString(CompanyLevel, value);
+    }
+
+    static String? getCompanyLevel() {
+      return prefs!.getString(CompanyLevel);
+    }
+
+
+
+
+
+    static Future<void> setloginID(String value) async {
+          await prefs!.setString(loginID, value);
+        }
+
+        static String? getloginID() {
+          return prefs!.getString(loginID);
+        }
+
+}
+

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "248299206274",
+    "firebase_url": "https://reporting-413d5.firebaseio.com",
+    "project_id": "reporting-413d5",
+    "storage_bucket": "reporting-413d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248299206274:android:3597cb9388932e35a2e69b",
+        "android_client_info": {
+          "package_name": "com.osr.reportingplush"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "248299206274-qr0cgp8ht4r64lh8vi3oid1i9l7kim4j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASkjv6UWP3OlRI7gicCteXoRIBZUNAZ2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "248299206274-qr0cgp8ht4r64lh8vi3oid1i9l7kim4j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
